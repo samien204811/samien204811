@@ -1,231 +1,155 @@
+<!-- Animated header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=215&color=0:0B0F17,55:131A2A,100:241B3D&fontColor=F3F6FF&fontAlignY=35&text=Kiesel%20IDE&fontSize=56&desc=Quartz%20Editor%20%C2%B7%20Native%20AIFS%20Engine%20%C2%B7%20Time-Travel%20Debugger&descSize=16&descAlignY=61&stroke=7CC4FA&strokeWidth=1.5&animation=twinkling" alt="KieselIDE" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:F4EFE6,100:C9B79C&fontColor=2B2B2B&text=Samien%20Shrestha&fontSize=48&fontAlignY=38&desc=Computer%20Scientist%20%C2%B7%20Compilers%20%C2%B7%20AI%20%C2%B7%20Embedded%20Systems&descSize=16&descAlignY=58&animation=fadeIn" alt="Samien Shrestha" width="100%"/>
 
-<a href="https://github.com/samien204811/Kiesel-IDE/releases/tag/v0.1.0-preview">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=950&color=7CC4FA&center=true&vCenter=true&width=720&lines=Native+C%2B%2B+IDE+for+Quartz+programs;Docking+Dear+ImGui+workspace+%2B+OpenGL+3.2;Native+AIFS+execution+%26+trace+history;Deterministic+time-travel+debugging+in+progress" alt="KieselIDE capabilities"/>
+<a href="https://github.com/samien204811">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=5B4B3A&center=true&vCenter=true&width=640&lines=Building+compilers+and+developer+tools;Designing+semantic+AI+assistants;Shipping+ESP32+and+IoT+systems;Two+patents+%C2%B7+Published+researcher;Gold+Medalist+%C2%B7+CGPA+9.79%2F10" alt="Typing animation"/>
 </a>
 
-[![Download macOS ARM64](https://img.shields.io/badge/Download-macOS%20ARM64-2ea043?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/samien204811/Kiesel-IDE/releases/tag/v0.1.0-preview)
-[![Website](https://img.shields.io/badge/Website-Visit-58a6ff?style=for-the-badge&logo=githubpages&logoColor=white)](https://samien204811.github.io/Kiesel-IDE/)
-![C++](https://img.shields.io/badge/C%2B%2B-Native-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![CMake](https://img.shields.io/badge/Build-CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-3.2-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
-![Dear ImGui](https://img.shields.io/badge/UI-Dear%20ImGui-bc8cff?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Preview%20v0.1.0-f0883e?style=for-the-badge)
+<br/>
 
-[Overview](#-overview) · [Quick Install](#-quick-install) · [Features](#-features) · [Architecture](#-architecture) · [Status](#-development-status) · [Roadmap](#-roadmap) · [Ecosystem](#-kiesel-ecosystem)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Render-5B4B3A?style=for-the-badge&logo=render&logoColor=white)](https://samien-shrestha-portfolio.onrender.com)
+[![Portfolio Mirror](https://img.shields.io/badge/Portfolio-GitHub%20Pages-8C7A64?style=for-the-badge&logo=github&logoColor=white)](https://samien204811.github.io/MyPortfolio)
+![Location](https://img.shields.io/badge/Kaiserslautern-Germany-C9B79C?style=for-the-badge&logo=googlemaps&logoColor=2B2B2B)
+![Profile Views](https://komarev.com/ghpvc/?username=samien204811&label=Profile%20Views&color=8C7A64&style=for-the-badge)
 
 </div>
 
 ---
 
-## Overview
+## 👋 About
 
-**Kiesel IDE** is a C++ desktop IDE that brings Quartz development, compilation, AIFS simulation, and debugging into one integrated environment.
+I'm a Computer Science graduate from **Sharda University** (2022–2025, CGPA **9.79/10**, **Vice-Chancellor's Gold Medal**), based in Kaiserslautern, Germany. I build systems where intelligent software meets the real world: from compilers and custom language models to ESP32-based automation and new cryptographic ideas.
 
-Built with **Dear ImGui, GLFW, and OpenGL**, it combines a dedicated Quartz source editor, workspace management, compiler integration, and a native AIFS simulation engine. It is part of the broader **Kiesel ecosystem**, alongside **KieselCompiler**, an independent compiler infrastructure being developed to progressively replace external language-processing dependencies.
-
-```mermaid
-flowchart LR
-    Q[Quartz Source] --> C[Averest Compiler]
-    C --> A[AIFS Model]
-    A --> S[Native Simulator]
-    S --> D[History & Debugger]
-```
-
-> [!NOTE]
-> Averest currently handles Quartz-to-AIFS compilation, while KieselIDE uses its **own native simulator** to execute the generated AIFS representation. The long-term goal is a workflow that is entirely maintainable within the Kiesel ecosystem.
+My work spans academic research, patent-backed innovation, and hands-on engineering. I like turning ambitious ideas into working software, and I'm currently **seeking graduate school opportunities** in AI, systems, and applied research, with a focus on Germany and the rest of Europe.
 
 ---
 
-## Quick Install
+## 🚀 Featured Projects
 
-Download the self-contained archive from [GitHub Releases](https://github.com/samien204811/Kiesel-IDE/releases/latest) and grab **`Kiesel-IDE-v0.1.0-preview-macos-arm64.zip`** plus **`SHA256SUMS.txt`**.
+### 🧠 Recent
 
-1. Verify the checksum:
-   ```bash
-   shasum -a 256 -c SHA256SUMS.txt
-   ```
-2. Extract the archive and clear macOS quarantine if Gatekeeper blocks first launch:
-   ```bash
-   unzip Kiesel-IDE-v0.1.0-preview-macos-arm64.zip
-   xattr -dr com.apple.quarantine Kiesel-IDE-v0.1.0-preview
-   ```
-3. Run the IDE:
-   ```bash
-   ./Kiesel-IDE-v0.1.0-preview/KieselIDE
-   ```
+| Project | What it is |
+| :-- | :-- |
+| 🛠️ **Kiesel Compiler** | A compiler for the **Kiesel** language, covering the pipeline from source code to executable output. |
+| 💻 **KieselIDE** | A dedicated development environment for writing, running, and debugging Kiesel programs. |
 
----
+### 📚 Earlier Work
 
-## Features
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Area                         | Capabilities                                                                                  |
-| :--------------------------- | :-------------------------------------------------------------------------------------------- |
-| **Desktop Environment**      | Native C++ desktop app, GLFW/OpenGL rendering, Dear ImGui docking, modular architecture       |
-| **Quartz Editor**            | Integrated source editor, Quartz syntax highlighting, file load/save, dark theme              |
-| **Workspace Management**     | Working-directory selection, file tree browsing, load/save/refresh operations                 |
-| **Compiler Integration**     | Averest discovery, Quartz-to-AIFS compilation, diagnostic capture, compile-and-simulate flow  |
-| **Native AIFS Simulation**   | Native AIFS loading, execution, state-transition tracking, traces, and logs                   |
-| **Debugging Infrastructure** | Recorded simulation history; _planned:_ variable inspection, state diffs, timeline navigation |
+#### 🌌 Cosmic Hash
+A novel hashing architecture that blends classical cryptographic methods with astronomical datasets and star-map-based transformations. **Published research.**
 
----
+</td>
+<td width="50%" valign="top">
 
-## Architecture
+#### 🤖 Kenji AI Assistant
+A custom Small Language Model with semantic similarity matching, knowledge-base learning, contextual memory, and a scalable architecture.
 
-KieselIDE separates the graphical interface from compilation and simulation logic so each subsystem can evolve independently.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-```mermaid
-flowchart LR
-    subgraph UI["Interface"]
-        APP[Application] --- STATE[Application State]
-        ED[Editor]
-        WS[Workspace]
-        CON[Console]
-    end
-    subgraph CORE["Core"]
-        TC[Toolchain Integration]
-        SIM[AIFS Simulator]
-        DBG[Debugger]
-    end
-    ED --> WS
-    APP --> TC
-    TC -->|AIFS| SIM
-    SIM -->|history| DBG
-    TC -.->|diagnostics| CON
-    SIM -.->|logs| CON
-    DBG -.->|inspection| CON
-    classDef ui fill:#1f6feb22,stroke:#58a6ff,color:#c9d1d9
-    classDef core fill:#8957e522,stroke:#bc8cff,color:#c9d1d9
-    class APP,STATE,ED,WS,CON ui
-    class TC,SIM,DBG core
-```
+#### 🗺️ WanderGo
+An interactive travel platform where users reveal the world map through exploration, location visits, and shared travel experiences.
 
-| Component                 | Responsibility                                  |
-| :------------------------ | :---------------------------------------------- |
-| **Application**           | Window lifecycle, rendering, and initialization |
-| **Application State**     | Shared application and workflow state           |
-| **Workspace**             | Project files and filesystem operations         |
-| **Editor**                | Quartz source editing                           |
-| **Toolchain Integration** | External compiler invocation                    |
-| **AIFS Simulator**        | Native model execution                          |
-| **Console**               | Diagnostics, logs, and execution output         |
-| **Debugger**              | Simulation history and state inspection         |
+</td>
+<td width="50%" valign="top">
 
-### Technology Stack
+#### 🏥 LoMe: Smart Hospital Navigation
+Indoor wayfinding that helps patients move through complex healthcare facilities while supporting resource allocation and operational efficiency.
 
-| Technology           | Purpose                         |
-| :------------------- | :------------------------------ |
-| **C++**              | Core application                |
-| **CMake**            | Build system                    |
-| **GLFW**             | Window and input management     |
-| **OpenGL 3.2**       | Rendering                       |
-| **Dear ImGui**       | Graphical interface             |
-| **ImGui TextEditor** | Source editing                  |
-| **Averest**          | Current Quartz-to-AIFS compiler |
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### ⚡ Smart Grid Management System
+An IoT-powered monitoring and automation platform for energy optimization, real-time analytics, and smart infrastructure management. **Patent-backed.**
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Development Status
+## 🏆 Research & Innovation
 
-| Subsystem                                 | Status                                        |
-| :---------------------------------------- | :-------------------------------------------- |
-| Desktop application and docking interface | Implemented                                   |
-| Quartz editor                             | Foundation implemented                        |
-| Workspace and file management             | Foundation implemented                        |
-| Averest integration                       | Working compilation workflow                  |
-| Native AIFS simulator                     | Foundation implemented; compatibility ongoing |
-| Simulation traces and logging             | Foundation implemented                        |
-| Time-travel debugger                      | In development                                |
-| Variable inspector                        | Planned                                       |
-| AIFS explorer                             | Planned                                       |
-| KieselCompiler integration                | Planned                                       |
-| Advanced simulation visualization         | Planned                                       |
+- 📄 **Published research** on *Cosmic Hash*, a novel hashing algorithm
+- 📝 **Two national patents**
+  - Smart Grid Load Management / Optimization System
+  - Railway Track Safety & Automation System
+- 🎓 Vice-Chancellor's Gold Medal, Sharda University
+- 🔬 Interests: Compilers, AI, Cybersecurity, Distributed Systems, Human-Centered Computing
 
 ---
 
-## Roadmap
-
-```mermaid
-timeline
-    title KieselIDE Roadmap
-    Done: Desktop architecture: ImGui docking: Quartz editor: Workspace and files: Averest workflow: Native AIFS simulator
-    Next: AIFS compatibility and semantic correctness: Timeline-based debugging
-    Later: Variable inspection and state-change visualization: Structured AIFS explorer
-    Future: KieselCompiler integration: Cross-platform support
-```
-
-- [x] Establish the desktop application architecture
-- [x] Integrate Dear ImGui docking
-- [x] Implement the Quartz editor
-- [x] Establish workspace and file management
-- [x] Integrate the Averest compilation workflow
-- [x] Establish a native AIFS simulator
-- [ ] Expand AIFS compatibility and semantic correctness
-- [ ] Develop timeline-based simulation debugging
-- [ ] Implement variable inspection and state-change visualization
-- [ ] Build a structured AIFS explorer
-- [ ] Integrate KieselCompiler
-- [ ] Expand cross-platform support
-
----
-
-## Kiesel Ecosystem
-
-```mermaid
-flowchart LR
-    IDE["KieselIDE<br/>Editor · Workspace · Simulation · Debugger"]
-    KC["KieselCompiler<br/>Quartz/AIFS Frontends · Semantic Analysis · IRs"]
-    AV["Averest<br/>Current Compiler"]
-    IDE -. today .-> AV
-    IDE == planned ==> KC
-    style IDE fill:#1f6feb22,stroke:#58a6ff,color:#c9d1d9
-    style KC fill:#8957e522,stroke:#bc8cff,color:#c9d1d9
-    style AV fill:#f0883e22,stroke:#f0883e,color:#c9d1d9
-```
-
-| Project            | Responsibility                                                                                                              |
-| :----------------- | :-------------------------------------------------------------------------------------------------------------------------- |
-| **KieselIDE**      | Graphical development environment, workspace, simulation interface, and debugging                                           |
-| **KieselCompiler** | Independent Quartz frontend, AIFS frontend, semantic analysis, intermediate representations, and compilation infrastructure |
-
----
-
-## Design Principles
-
-| Principle            | Meaning                                                                                  |
-| :------------------- | :--------------------------------------------------------------------------------------- |
-| **Modularity**       | Keep application, editor, compiler, simulator, and debugger responsibilities separate    |
-| **Independence**     | Progressively reduce reliance on external toolchain components                           |
-| **Correctness**      | Validate language and AIFS semantics against real programs and generated representations |
-| **Extensibility**    | Support additional analysis, debugging, and compilation capabilities                     |
-| **Native execution** | Make the Kiesel simulator responsible for AIFS execution                                 |
-
-<details>
-<summary><b>Project Structure</b></summary>
-
-The project is organized into application, editor, workspace, toolchain, and simulation subsystems. Exact directory organization may evolve as the architecture develops.
-
-</details>
-
-<details>
-<summary><b>Project Scope</b></summary>
-
-KieselIDE is an independent implementation of a development environment for the Quartz language. It does not claim authorship of Quartz, the AIFS format, or Averest.
-
-Averest currently supplies the Quartz-to-AIFS compilation stage. Kiesel's own simulator handles AIFS execution, and KieselCompiler is being developed as an independent compiler infrastructure.
-
-</details>
-
----
-
-## License
-
-Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for details.
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:241B3D,50:131A2A,100:0B0F17&stroke=C4A7FF&strokeWidth=1.5&animation=fadeIn" alt="KieselIDE footer" width="100%"/>
+| Category | Technologies |
+| :-- | :-- |
+| **Languages** | Python · Java · C/C++ · Dart · JavaScript · SQL |
+| **Compilers & Tools** | Lexing · Parsing · Code Generation · IDE Tooling |
+| **AI & ML** | TensorFlow · NLP · Semantic Search · Vector Databases · Custom SLMs |
+| **Mobile & Web** | Flutter · Flask · REST APIs · HTML · CSS |
+| **Embedded & IoT** | ESP32 · Arduino · MicroPython · Sensor Integration |
+| **Databases** | Firebase · SQLite · FAISS · JSON Knowledge Bases |
+| **Platforms** | Git · Linux · Android Studio · VS Code · Thonny |
+
+</div>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,dart,js,flutter,flask,tensorflow,firebase,sqlite,arduino,git,linux,vscode,androidstudio&theme=light" alt="Skills"/>
+
+</div>
+
+---
+
+## 📊 GitHub Snapshot
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=samien204811&show_icons=true&hide_border=true&bg_color=FBF8F3&title_color=5B4B3A&icon_color=8C7A64&text_color=2B2B2B" alt="Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samien204811&layout=compact&hide_border=true&langs_count=10&bg_color=FBF8F3&title_color=5B4B3A&text_color=2B2B2B" alt="Top Languages"/>
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=samien204811&hide_border=true&background=FBF8F3&ring=8C7A64&fire=8C7A64&currStreakLabel=5B4B3A&sideLabels=5B4B3A&currStreakNum=2B2B2B&sideNums=2B2B2B&dates=6B6B6B" alt="Streak"/>
+
+</div>
+
+---
+
+## 🌱 Currently Exploring
+
+- ⚙️ Compiler design and developer tooling (Kiesel, KieselIDE)
+- 🤖 Custom language models and AI agents
+- 🔎 Semantic search architectures
+- 📟 Embedded AI on resource-constrained devices
+- 📱 Advanced Flutter application development
+- 🔐 Applied cryptography and security research
+
+---
+
+## 🤝 Let's Connect
+
+- 💬 Ask me about: compilers, AI, Flutter, ESP32, Python, system design, or publishing research
+- 🎯 Goal: build technology that bridges research innovation with real-world impact
+
+<div align="center">
+
+<br/>
+
+*"The best way to predict the future is to invent it."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:C9B79C,100:F4EFE6&section=footer" width="100%" alt=""/>
 
 </div>
