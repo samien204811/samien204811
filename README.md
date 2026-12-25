@@ -1,18 +1,23 @@
 <!-- Animated header -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:F4EFE6,100:C9B79C&fontColor=2B2B2B&text=Samien%20Shrestha&fontSize=48&fontAlignY=38&desc=Computer%20Scientist%20%C2%B7%20Compilers%20%C2%B7%20AI%20%C2%B7%20Embedded%20Systems&descSize=16&descAlignY=58&animation=fadeIn" alt="Samien Shrestha" width="100%"/>
-
-<a href="https://github.com/samien204811">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=5B4B3A&center=true&vCenter=true&width=640&lines=Building+compilers+and+developer+tools;Designing+semantic+AI+assistants;Shipping+ESP32+and+IoT+systems;Two+patents+%C2%B7+Published+researcher;Gold+Medalist+%C2%B7+CGPA+9.79%2F10" alt="Typing animation"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=rect&width=1200&height=176&color=0:07132B,60:0F2A7A,100:1D63FF&fontColor=F8FAFC&text=Samien%20Shrestha&fontSize=42&fontAlignY=43&desc=Compilers%20%C2%B7%20Synchronous%20Systems%20%C2%B7%20AI%20%C2%B7%20Embedded&descSize=14.5&descAlignY=67&animation=fadeIn" alt="Samien Shrestha" width="100%"/>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Render-5B4B3A?style=for-the-badge&logo=render&logoColor=white)](https://samien-shrestha-portfolio.onrender.com)
-[![Portfolio Mirror](https://img.shields.io/badge/Portfolio-GitHub%20Pages-8C7A64?style=for-the-badge&logo=github&logoColor=white)](https://samien204811.github.io/MyPortfolio)
-![Location](https://img.shields.io/badge/Kaiserslautern-Germany-C9B79C?style=for-the-badge&logo=googlemaps&logoColor=2B2B2B)
-![Profile Views](https://komarev.com/ghpvc/?username=samien204811&label=Profile%20Views&color=8C7A64&style=for-the-badge)
+<a href="https://github.com/samien204811">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=2800&pause=1100&color=60A5FA&center=true&vCenter=true&width=640&lines=Compilers+%26+developer+tooling;Synchronous+simulation+%26+debuggers;Embedded+systems+%26+applied+AI;2+patents+%C2%B7+CGPA+9.79%2F10" alt="Typing animation"/>
+</a>
+
+</div>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Render-1D63FF?style=for-the-badge&logo=render&logoColor=white)](https://samien-shrestha-portfolio.onrender.com)
+[![Portfolio Mirror](https://img.shields.io/badge/Portfolio-GitHub%20Pages-0F2A7A?style=for-the-badge&logo=github&logoColor=38BDF8)](https://samien204811.github.io/MyPortfolio)
+![Location](https://img.shields.io/badge/Kaiserslautern-Germany-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Profile Views](https://komarev.com/ghpvc/?username=samien204811&label=Profile%20Views&color=1D63FF&style=for-the-badge)
 
 </div>
 
@@ -20,9 +25,9 @@
 
 ## 👋 About
 
-I'm a Computer Science graduate from **Sharda University** (2022–2025, CGPA **9.79/10**, **Vice-Chancellor's Gold Medal**), based in Kaiserslautern, Germany. I build systems where intelligent software meets the real world: from compilers and custom language models to ESP32-based automation and new cryptographic ideas.
+I'm a Computer Science graduate from **Sharda University** (2022–2025, CGPA **9.79/10**, **Vice-Chancellor's Gold Medal**), currently pursuing an **M.Sc. in Computer Science at RPTU Kaiserslautern-Landau** in Kaiserslautern, Germany. I build systems where intelligent software meets the real world: from compilers and custom language models to ESP32-based automation and cryptographic ideas.
 
-My work spans academic research, patent-backed innovation, and hands-on engineering. I like turning ambitious ideas into working software, and I'm currently **seeking graduate school opportunities** in AI, systems, and applied research, with a focus on Germany and the rest of Europe.
+My work spans academic research, patent-backed innovation, and hands-on engineering. I like turning ambitious ideas into working software, with a focus on compilers, embedded systems, and applied AI across Germany and Europe.
 
 ---
 
@@ -107,7 +112,7 @@ An IoT-powered monitoring and automation platform for energy optimization, real-
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,dart,js,flutter,flask,tensorflow,firebase,sqlite,arduino,git,linux,vscode,androidstudio&theme=light" alt="Skills"/>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,dart,js,flutter,flask,tensorflow,firebase,sqlite,arduino,git,linux,vscode,androidstudio&theme=dark" alt="Skills"/>
 
 </div>
 
@@ -117,12 +122,12 @@ An IoT-powered monitoring and automation platform for energy optimization, real-
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=samien204811&show_icons=true&hide_border=true&bg_color=FBF8F3&title_color=5B4B3A&icon_color=8C7A64&text_color=2B2B2B" alt="Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samien204811&layout=compact&hide_border=true&langs_count=10&bg_color=FBF8F3&title_color=5B4B3A&text_color=2B2B2B" alt="Top Languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=samien204811&show_icons=true&hide_border=true&bg_color=0B1324&title_color=38BDF8&icon_color=1D63FF&text_color=E2E8F0" alt="Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samien204811&layout=compact&hide_border=true&langs_count=10&bg_color=0B1324&title_color=38BDF8&icon_color=1D63FF&text_color=E2E8F0" alt="Top Languages"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=samien204811&hide_border=true&background=FBF8F3&ring=8C7A64&fire=8C7A64&currStreakLabel=5B4B3A&sideLabels=5B4B3A&currStreakNum=2B2B2B&sideNums=2B2B2B&dates=6B6B6B" alt="Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=samien204811&hide_border=true&background=0B1324&ring=1D63FF&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=93C5FD&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="Streak"/>
 
 </div>
 
@@ -150,6 +155,6 @@ An IoT-powered monitoring and automation platform for energy optimization, real-
 
 *"The best way to predict the future is to invent it."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:C9B79C,100:F4EFE6&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:1D63FF,50:0F2A7A,100:07132B&stroke=38BDF8&strokeWidth=1.5&section=footer" width="100%" alt=""/>
 
 </div>
